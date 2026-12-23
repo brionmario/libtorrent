@@ -64,7 +64,7 @@ jobs:
       MATRIX_WORKFLOW_DISPATCH: |
         {
           "include": [
-            {"os": "macos-15", "CIBW_BUILD": "cp315-macosx_arm64", "CIBW_ARCHS_MACOS": "arm64", "MACOSX_DEPLOYMENT_TARGET": "15"}
+            {"os": "ubuntu-24.04", "CIBW_BUILD": "cp315-manylinux_x86_64", "CIBW_ARCHS_LINUX": "x86_64"}
           ]
         }
 
